@@ -1,4 +1,10 @@
+__pycache__/
+*.pyc
 .venv/
 data/
-__pycache__/
-.ipynb_checkpoints/
+checkpoints/
+*.pt
+*.ckpt
+*.fbx
+outputs/
+.DS_Store
