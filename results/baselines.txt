@@ -1,0 +1,14 @@
+=== Global quat losses ===
+Lengths          |      5 |     15 |     30 |     45
+Zero-V           |   0.56 |   1.10 |   1.51 |   1.81
+Interp.          |   0.22 |   0.62 |   0.98 |   1.25
+
+=== Global pos losses ===
+Lengths          |      5 |     15 |     30 |     45
+Zero-V           |  1.523 |  3.694 |  6.600 |  9.329
+Interp.          |  0.373 |  1.249 |  2.316 |  3.447
+
+=== NPSS on global quats ===
+Lengths          |     5  |    15  |    30  |    45
+Zero-V           | 0.0053 | 0.0522 | 0.2318 | 0.4918
+Interp.          | 0.0023 | 0.0391 | 0.2013 | 0.4493
